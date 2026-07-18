@@ -1,0 +1,23 @@
+{
+  "name": "@xsim/cli",
+  "version": "0.0.1",
+  "description": "Programmatic iOS simulator seeding CLI",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "bin": {
+    "xsim": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "node --check src/index.js",
+    "link": "npm link",
+    "unlink": "npm unlink -g @xsim/cli"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "yaml": "^2.5.1"
+  }
+}
