@@ -18,6 +18,20 @@ Benefits:
 - keep simulator setup close to the project in `.xsim/`
 - clean up generated simulators quickly when you are done
 
+## Install globally
+
+Run:
+
+```bash
+npm install -g @xsim/cli
+```
+
+Then confirm the CLI is available:
+
+```bash
+xsim --help
+```
+
 ## Core workflow
 
 ### 1. Create a profile
